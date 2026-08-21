@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.claude/
+.codex/
+assessment/
+reference/
+courseware/archive/
+courseware/assets/
+courseware/build/
+courseware/qa/
+courseware/qa-*/
+courseware/COURSEWARE-QA-*.md
+__pycache__/
+*.py[cod]
+~$*
