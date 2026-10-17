@@ -2,6 +2,8 @@
 
 **WSQ course code:** TGS-2026064536  
 **Duration:** 2 days / 16 hours, comprising 13.5 training hours and 2.5 assessment hours  
+**Programme:** WSQ  
+**Funding:** Up to 70% course fee funding for eligible learners (e.g. SME employees, Mid-career Enhanced Subsidy); eligibility and terms apply — see the course page.  
 **Provider:** Tertiary Infotech Academy Pte Ltd
 
 [View course and registration details](https://www.tertiarycourses.com.sg/casl-video-editing-with-premiere-pro.html)
